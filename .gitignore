@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/data/
+/demo_saida/
+*.pdf
+*.csv
+*.xlsx
+*.docx
+*.pbix
+*.pbit
+!exemplos/modelo_tratativas.xlsx
